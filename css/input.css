@@ -1,0 +1,6 @@
+@font-face {
+  font-family: 'CustomFont';
+  src: url('https://fonts.google.com/selection/embed') format('woff2');
+}
+
+@import "tailwindcss";
